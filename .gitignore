@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/
+outputs/
+data/normalized/
+wandb/
+modelssss/
+fer2013/
+backup/
+logs/
